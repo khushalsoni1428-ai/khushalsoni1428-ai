@@ -1,75 +1,165 @@
-
+ 
 <div align="center">
 
-<img src="assets/github-banner.png" width="100%" />
+<img src="assets/github-banner.png" width="100%" alt="Khushal Soni GitHub Banner"/>
 
-# Hi, I'm Khushal Soni 👋
+# Hey, I'm Khushal Soni 👋
 
-### Software Developer | Java & DSA | AI/ML Explorer
+### `Software Developer` · `Java & DSA` · `AI/ML Explorer`
 
-*Learning, building and solving problems one commit at a time.*
+Building projects, solving problems and learning something new every day.
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/khushalsoni1428-ai)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/khushal-soni-94481a318)
+<p>
+  <a href="https://github.com/khushalsoni1428-ai">
+    <img src="https://img.shields.io/badge/GitHub-Profile-7C3AED?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+  <a href="https://linkedin.com/in/khushal-soni-94481a318">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-2563EB?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+</p>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&lines=Passionate+about+Software+Development;Learning+Java+%26+Data+Structures;Exploring+AI+%26+Machine+Learning;Turning+Ideas+Into+Projects" alt="Typing SVG"/>
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+## 💫 About Me
 
-I'm a Computer Science student at DIT University, passionate about software development and problem solving.
+```yaml
+name: Khushal Soni
+education: B.Tech - Computer Science Engineering
+university: DIT University
+current_focus:
+  - Java Programming
+  - Data Structures & Algorithms
+  - Problem Solving
+  - Software Development
+exploring:
+  - Artificial Intelligence
+  - Machine Learning
+  - Intelligent Applications
+goal: Become a skilled Software Engineer
+```
 
-- 🎓 B.Tech Computer Science Engineering
-- 💻 Currently focusing on Java and Data Structures & Algorithms
-- 🧠 Exploring Artificial Intelligence and Machine Learning
-- 🚀 Interested in building practical software solutions
-- 🎯 Working towards becoming a skilled Software Engineer
+- 🎓 Computer Science student at DIT University.
+- 💻 Currently strengthening my Java and DSA fundamentals.
+- 🧠 Exploring AI, Machine Learning and intelligent systems.
+- 🚀 Interested in building practical and impactful software.
+- 📈 Believe in consistency, curiosity and continuous learning.
 
 ---
 
-## 🛠️ Tech Stack
+## ⚡ Tech Stack
 
-### Languages
+### 👨‍💻 Programming Languages
+
 <p>
 <img src="https://skillicons.dev/icons?i=java,python,c,js" />
 </p>
 
-### Development Tools
+### 🌐 Web Development
+
 <p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,html,css" />
+<img src="https://skillicons.dev/icons?i=html,css,js,flask,streamlit" />
 </p>
 
-### AI & Machine Learning
+### 🤖 AI & Machine Learning
+
 <p>
 <img src="https://skillicons.dev/icons?i=python,tensorflow,sklearn" />
+</p>
+
+### 🛠️ Tools & Platforms
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,linux" />
 </p>
 
 ---
 
 ## 🚀 Featured Projects
 
-### 1. VIA – Personal AI Assistant
-A personal AI assistant project focused on conversational interaction and computer automation.
+<table>
+<tr>
+<td width="50%" valign="top">
 
-### 2. NEXUS – Adaptive Agentic Computing
-An ambitious project concept focused on learning workflows and intelligent task automation.
+### 🤖 VIA — Personal AI Assistant
 
-### 3. Machine Learning Projects
-Practical machine learning experiments involving classification, prediction and data analysis.
+An AI assistant project focused on conversational interaction and computer automation.
 
-<!-- Add your actual repository links here when published -->
+**Focus Areas**
+- Conversational AI
+- Voice interaction
+- Task automation
+
+<a href="https://github.com/khushalsoni1428-ai/Via">
+<img src="https://img.shields.io/badge/View_Project-7C3AED?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</td>
+<td width="50%" valign="top">
+
+### 🧠 NEXUS — Adaptive Agentic Computing
+
+A long-term project concept exploring intelligent workflow learning and adaptive task automation.
+
+**Focus Areas**
+- AI agents
+- Workflow learning
+- Task planning
+- Adaptive automation
+
+<img src="https://img.shields.io/badge/Long--Term_Project-6D28D9?style=for-the-badge"/>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🏥 Breast Cancer Prediction
+
+A machine learning classification project with an interactive Streamlit interface.
+
+**Focus Areas**
+- Classification
+- Data preprocessing
+- Model evaluation
+- Streamlit
+
+</td>
+<td width="50%" valign="top">
+
+### ⚡ Electricity Demand Forecasting
+
+An ML project exploring electricity demand prediction using historical demand data.
+
+**Focus Areas**
+- Time-series analysis
+- Feature engineering
+- Neural networks
+- Forecasting
+
+</td>
+</tr>
+</table>
 
 ---
 
 ## 📚 Currently Learning
 
-- Java Programming
-- Data Structures & Algorithms
+<p>
+<img src="https://img.shields.io/badge/Java-Learning-7C3AED?style=flat-square&logo=openjdk&logoColor=white"/>
+<img src="https://img.shields.io/badge/DSA-In_Progress-8B5CF6?style=flat-square"/>
+<img src="https://img.shields.io/badge/OOP-Strengthening-6366F1?style=flat-square"/>
+<img src="https://img.shields.io/badge/AI%2FML-Exploring-2563EB?style=flat-square"/>
+</p>
+
+- Data Structures and Algorithms
 - Object-Oriented Programming
 - Problem Solving
-- Software Engineering
-- AI & Machine Learning
+- Software Development
+- Machine Learning Fundamentals
 
 ---
 
@@ -77,25 +167,4 @@ Practical machine learning experiments involving classification, prediction and 
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=khushalsoni1428-ai&show_icons=true&theme=tokyonight&hide_border=true" />
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=khushalsoni1428-ai&layout=compact&theme=tokyonight&hide_border=true" />
-
-<img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=khushalsoni1428-ai&theme=tokyonight&hide_border=true" />
-
-</div>
-
----
-
-## 🤝 Let's Connect
-
-- GitHub: https://github.com/khushalsoni1428-ai
-- LinkedIn: https://linkedin.com/in/khushal-soni-94481a318
-
-<div align="center">
-
-### "Consistency beats talent when talent doesn't work consistently."
-
-**Thanks for visiting my profile! ⭐**
-
-</div>
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=khushalsoni1428-ai&show_icons=true&theme=tokyonight&bg_color=0B1120&title
