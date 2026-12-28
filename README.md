@@ -1,7 +1,7 @@
  
 <div align="center">
 
-<img src="assets/github-banner.png" width="100%" alt="Khushal Soni GitHub Banner"/>
+<img src="assets/github-banner.png.png" width="100%" alt="Khushal Soni GitHub Banner"/>
 
 # Hey, I'm Khushal Soni 👋
 
