@@ -1,166 +1,234 @@
- <div align="center">
+&#x20;\<div align="center">
 
-<img src="assets/github-banner.png.png" width="100%" alt="Khushal Soni GitHub Banner"/>
+\<img src="assets/github-banner.png.png" width="100%" alt="Khushal Soni — Developer Banner"/>
 
-<br/>
+\<br/>
 
-# 👋 Hey, I'm Khushal Soni
+# KHUSHAL SONI
 
-### Software Developer | Java & DSA | AI/ML Explorer
+### Software Developer · Java & DSA · AI/ML
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=8B5CF6&center=true&vCenter=true&width=650&lines=Building+Ideas+Into+Reality;Java+%7C+Data+Structures+%26+Algorithms;Exploring+Artificial+Intelligence;Always+Learning.+Always+Building." alt="Typing animation"/>
+\<p>   \<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=900&color=A78BFA&center=true&vCenter=true&width=650&lines=Engineering+Ideas+Into+Reality.;Learning+DSA.+Building+Software.;Exploring+Intelligent+Systems.;Curiosity+Driven.+Code+Focused](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=500\&size=17\&duration=3000\&pause=900\&color=A78BFA\&center=true\&vCenter=true\&width=650\&lines=Engineering+Ideas+Into+Reality.;Learning+DSA.+Building+Software.;Exploring+Intelligent+Systems.;Curiosity+Driven.+Code+Focused)." alt="Developer introduction"/> \</p>
 
-<br/>
+\<p>   \<a href="[https://github.com/khushalsoni1428-ai](https://github.com/khushalsoni1428-ai)">\<img src="[https://img.shields.io/badge/GITHUB-0B1120?style=for-the-badge&logo=github&logoColor=A78BFA](https://img.shields.io/badge/GITHUB-0B1120?style=for-the-badge\&logo=github\&logoColor=A78BFA)" alt="GitHub"/>\</a>   \<a href="[https://linkedin.com/in/khushal-soni-94481a318](https://linkedin.com/in/khushal-soni-94481a318)">\<img src="[https://img.shields.io/badge/LINKEDIN-0B1120?style=for-the-badge&logo=linkedin&logoColor=38BDF8](https://img.shields.io/badge/LINKEDIN-0B1120?style=for-the-badge\&logo=linkedin\&logoColor=38BDF8)" alt="LinkedIn"/>\</a> \</p>
 
-<a href="https://github.com/khushalsoni1428-ai">
-<img src="https://img.shields.io/badge/GitHub-Follow_Me-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-</a>
-<a href="https://linkedin.com/in/khushal-soni-94481a318">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-2563EB?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>
+\<p>   \<img src="[https://img.shields.io/badge/01-JAVA%20%26%20DSA-312E81?style=flat-square&labelColor=0B1120](https://img.shields.io/badge/01-JAVA%20%26%20DSA-312E81?style=flat-square\&labelColor=0B1120)"/>   \<img src="[https://img.shields.io/badge/02-SOFTWARE%20ENGINEERING-312E81?style=flat-square&labelColor=0B1120](https://img.shields.io/badge/02-SOFTWARE%20ENGINEERING-312E81?style=flat-square\&labelColor=0B1120)"/>   \<img src="[https://img.shields.io/badge/03-ARTIFICIAL%20INTELLIGENCE-312E81?style=flat-square&labelColor=0B1120](https://img.shields.io/badge/03-ARTIFICIAL%20INTELLIGENCE-312E81?style=flat-square\&labelColor=0B1120)"/> \</p>
 
-<br/><br/>
-
-<img src="https://img.shields.io/badge/FOCUS-JAVA%20%26%20DSA-7C3AED?style=flat-square"/>
-<img src="https://img.shields.io/badge/INTEREST-AI%2FML-6366F1?style=flat-square"/>
-<img src="https://img.shields.io/badge/MINDSET-CONTINUOUS%20LEARNING-2563EB?style=flat-square"/>
-
-</div>
+\</div>
 
 ---
 
-## 👨‍💻 About Me
+\<div align="center">
 
-I'm a Computer Science student passionate about software development, problem-solving and exploring intelligent technologies.
+`ABOUT`  ·  `TECH STACK`  ·  `PROJECTS`  ·  `ACTIVITY`
 
-- 🎓 B.Tech in Computer Science Engineering at DIT University.
-- 💻 Currently focusing on Java and Data Structures & Algorithms.
-- 🧠 Exploring Artificial Intelligence and Machine Learning.
-- 🚀 Interested in building practical software solutions.
-- 📈 Continuously learning, experimenting and improving my skills.
+\</div>
+
+## 01 / The Developer
+
+\<table>
+\<tr>
+\<td width="58%" valign="top">
+
+### Building. Learning. Evolving.
+
+I'm Khushal, a Computer Science Engineering student at DIT University with an interest in software engineering, problem-solving and intelligent technologies.
+
+Currently working on strengthening my programming fundamentals while exploring how software and AI can solve real-world problems.
+
+- 🎓 B.Tech — Computer Science Engineering
+- 💻 Primary language — Java
+- 🧩 Focus — Data Structures & Algorithms
+- 🧠 Exploring — AI / Machine Learning
+- 🚀 Goal — Build impactful software products
+
+\</td> \<td width="42%" valign="top">
+
+### CURRENT STATUS
+
+\<img src="[https://img.shields.io/badge/LEARNING-JAVA-8B5CF6?style=for-the-badge&logo=openjdk&logoColor=white](https://img.shields.io/badge/LEARNING-JAVA-8B5CF6?style=for-the-badge\&logo=openjdk\&logoColor=white)"/>
+
+\<br/>\<br/>
+
+\<img src="[https://img.shields.io/badge/FOCUS-DATA%20STRUCTURES-6366F1?style=for-the-badge](https://img.shields.io/badge/FOCUS-DATA%20STRUCTURES-6366F1?style=for-the-badge)"/>
+
+\<br/>\<br/>
+
+\<img src="[https://img.shields.io/badge/EXPLORING-AI%20%2F%20ML-2563EB?style=for-the-badge](https://img.shields.io/badge/EXPLORING-AI%20%2F%20ML-2563EB?style=for-the-badge)"/>
+
+\<br/>\<br/>
+
+**Mindset**
+
+`Learn → Build → Improve`
+
+\</td> \</tr> \</table>
 
 ---
 
-## ⚡ Tech Stack
+## 02 / Technical Arsenal
 
-<div align="center">
+\<div align="center">
 
-### 💻 Programming Languages
+### LANGUAGES
 
-<img src="https://skillicons.dev/icons?i=java,python,c,js" alt="Programming Languages"/>
+\<img src="[https://skillicons.dev/icons?i=java,python,c,js&theme=dark](https://skillicons.dev/icons?i=java,python,c,js\&theme=dark)" alt="Programming languages"/>
 
-### 🌐 Development
+### DEVELOPMENT
 
-<img src="https://skillicons.dev/icons?i=html,css,flask,streamlit" alt="Development Technologies"/>
+\<img src="[https://skillicons.dev/icons?i=html,css,flask,streamlit&theme=dark](https://skillicons.dev/icons?i=html,css,flask,streamlit\&theme=dark)" alt="Development technologies"/>
 
-### 🤖 AI & Machine Learning
+### AI / MACHINE LEARNING
 
-<img src="https://skillicons.dev/icons?i=tensorflow,sklearn" alt="AI and Machine Learning"/>
+\<img src="[https://skillicons.dev/icons?i=tensorflow,sklearn&theme=dark](https://skillicons.dev/icons?i=tensorflow,sklearn\&theme=dark)" alt="AI and ML tools"/>
 
-### 🛠️ Tools & Platforms
+### DEVELOPER TOOLS
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode" alt="Developer Tools"/>
+\<img src="[https://skillicons.dev/icons?i=git,github,vscode&theme=dark](https://skillicons.dev/icons?i=git,github,vscode\&theme=dark)" alt="Developer tools"/>
 
-</div>
+\</div>
 
 ---
 
-## 🚀 Featured Projects
+## 03 / Selected Work
 
-<table>
-<tr>
-<td width="50%" valign="top">
+*Ideas, experiments and systems I'm working on.*
 
-### 🤖 VIA — Personal AI Assistant
+\<table>
+\<tr>
+\<td width="50%" valign="top">
 
-An AI assistant project focused on conversational interaction and computer automation.
+\<h3>01. VIA\</h3>
 
-**Highlights**
+\<img src="[https://img.shields.io/badge/AI-ASSISTANT-7C3AED?style=flat-square](https://img.shields.io/badge/AI-ASSISTANT-7C3AED?style=flat-square)"/>
+
+**Personal AI Assistant**
+
+An assistant project exploring natural interaction, voice capabilities and computer automation.
+
+**Core areas**
+
 - Conversational AI
 - Voice interaction
 - Task automation
-- Personal assistance
 
-<a href="https://github.com/khushalsoni1428-ai/Via">
-<img src="https://img.shields.io/badge/VIEW_PROJECT-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="View VIA"/>
-</a>
+\<a href="[https://github.com/khushalsoni1428-ai/Via](https://github.com/khushalsoni1428-ai/Via)">↗ Explore repository\</a>
 
-</td>
-<td width="50%" valign="top">
+\</td> \<td width="50%" valign="top">
 
-### 🧠 NEXUS — Adaptive Agentic Computing
+\<h3>02. NEXUS\</h3>
 
-A long-term project concept exploring intelligent workflow learning and adaptive task automation.
+\<img src="[https://img.shields.io/badge/AGENTIC-AI-6366F1?style=flat-square](https://img.shields.io/badge/AGENTIC-AI-6366F1?style=flat-square)"/>
 
-**Focus Areas**
-- AI agents
+**Adaptive Agentic Computing**
+
+A long-term flagship concept focused on learning computer workflows and adapting intelligent task execution.
+
+**Core areas**
+
+- Agentic systems
 - Workflow learning
 - Task planning
 - Adaptive automation
 
-<img src="https://img.shields.io/badge/FLAGSHIP_CONCEPT-6D28D9?style=for-the-badge" alt="NEXUS concept"/>
+\<img src="[https://img.shields.io/badge/FLAGSHIP-CONCEPT-312E81?style=flat-square](https://img.shields.io/badge/FLAGSHIP-CONCEPT-312E81?style=flat-square)"/>
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+\</td> \</tr> \<tr> \<td width="50%" valign="top">
 
-### 🏥 Breast Cancer Prediction
+\<h3>03. Breast Cancer Prediction\</h3>
 
-A machine learning classification project with an interactive Streamlit interface.
+\<img src="[https://img.shields.io/badge/MACHINE-LEARNING-7C3AED?style=flat-square](https://img.shields.io/badge/MACHINE-LEARNING-7C3AED?style=flat-square)"/>
 
-**Highlights**
+An interactive ML classification project built around data analysis and model evaluation.
+
+**Core areas**
+
 - Classification
 - Data preprocessing
 - Model evaluation
-- Interactive interface
+- Streamlit interface
 
-<img src="https://img.shields.io/badge/MACHINE_LEARNING-7C3AED?style=flat-square" alt="Machine Learning"/>
+\</td> \<td width="50%" valign="top">
 
-</td>
-<td width="50%" valign="top">
+\<h3>04. Electricity Demand Forecasting\</h3>
 
-### ⚡ Electricity Demand Forecasting
+\<img src="[https://img.shields.io/badge/TIME-SERIES-2563EB?style=flat-square](https://img.shields.io/badge/TIME-SERIES-2563EB?style=flat-square)"/>
 
-An ML project exploring electricity demand prediction using historical demand data.
+An exploration of historical electricity demand data and predictive modelling.
 
-**Highlights**
-- Time-series analysis
+**Core areas**
+
 - Feature engineering
+- Time-series analysis
 - Neural networks
-- Demand forecasting
+- Forecasting
 
-<img src="https://img.shields.io/badge/FORECASTING-6366F1?style=flat-square" alt="Forecasting"/>
-
-</td>
-</tr>
-</table>
+\</td>
+\</tr>
+\</table>
 
 ---
 
-## 📚 Currently Learning
+## 04 / Current Learning Path
 
-<div align="center">
+\<table> \<tr> \<td width="33%" align="center">
 
-<img src="https://img.shields.io/badge/Java-Learning-7C3AED?style=for-the-badge&logo=openjdk&logoColor=white"/>
-<img src="https://img.shields.io/badge/DSA-In_Progress-8B5CF6?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/OOP-Strengthening-6366F1?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/AI%2FML-Exploring-2563EB?style=for-the-badge"/>
+### 01
 
-</div>
+**Java & DSA**
 
-- Data Structures and Algorithms
-- Object-Oriented Programming
-- Problem Solving
-- Software Engineering
-- Machine Learning Fundamentals
+Problem solving and programming fundamentals.
+
+\</td> \<td width="33%" align="center">
+
+### 02
+
+**Software Engineering**
+
+OOP, development and clean code.
+
+\</td> \<td width="33%" align="center">
+
+### 03
+
+**AI / ML**
+
+Intelligent applications and models.
+
+\</td> \</tr> \</table>
 
 ---
 
-## 📊 GitHub Dashboard
+## 05 / GitHub Analytics
 
-<div align="center">
+\<div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=khushalsoni1428-ai&show_icons=true&theme=tokyonight&bg_color=0B1120&title_color=A78BFA&icon_color=8B5CF6&text_color=C9D1D9&border_color=312E81" alt="GitHub Statistics"/>
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=khushalsoni1428-ai&show_icons=true&hide_border=true&bg_color=0B1120&title_color=A78BFA&icon_color=38BDF8&text_color=C9D1D9&rank_icon=github](https://github-readme-stats.vercel.app/api?username=khushalsoni1428-ai\&show_icons=true\&hide_border=true\&bg_color=0B1120\&title_color=A78BFA\&icon_color=38BDF8\&text_color=C9D1D9\&rank_icon=github)" alt="GitHub statistics"/>
 
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=khushalsoni1428-ai&layout=compact&theme=tokyonight&bg_color=0B1120&title_color=A78
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=khushalsoni1428-ai&layout=compact&hide_border=true&bg_color=0B1120&title_color=A78BFA&text_color=C9D1D9](https://github-readme-stats.vercel.app/api/top-langs/?username=khushalsoni1428-ai\&layout=compact\&hide_border=true\&bg_color=0B1120\&title_color=A78BFA\&text_color=C9D1D9)" alt="Most used languages"/>
+
+\<br/>\<br/>
+
+\<img width="90%" src="[https://github-readme-streak-stats.herokuapp.com/?user=khushalsoni1428-ai&hide_border=true&background=0B1120&ring=A78BFA&fire=38BDF8&currStreakLabel=A78BFA&sideLabels=C9D1D9&dates=94A3B8](https://github-readme-streak-stats.herokuapp.com/?user=khushalsoni1428-ai\&hide_border=true\&background=0B1120\&ring=A78BFA\&fire=38BDF8\&currStreakLabel=A78BFA\&sideLabels=C9D1D9\&dates=94A3B8)" alt="GitHub contribution streak"/>
+
+\</div>
+
+---
+
+## 06 / Beyond The Code
+
+\<div align="center">
+
+**Curiosity is the starting point. Building is the process.**
+
+\<br/>
+
+\<a href="[https://github.com/khushalsoni1428-ai](https://github.com/khushalsoni1428-ai)"> \<img src="[https://img.shields.io/badge/EXPLORE_MY_CODE-0B1120?style=for-the-badge&logo=github&logoColor=A78BFA](https://img.shields.io/badge/EXPLORE_MY_CODE-0B1120?style=for-the-badge\&logo=github\&logoColor=A78BFA)"/> \</a> \<a href="[https://linkedin.com/in/khushal-soni-94481a318](https://linkedin.com/in/khushal-soni-94481a318)"> \<img src="[https://img.shields.io/badge/LET](https://img.shields.io/badge/LET)'S_CONNECT-0B1120?style=for-the-badge&logo=linkedin&logoColor=38BDF8"/> \</a>
+
+\<br/>\<br/>
+
+### BUILD WITH PURPOSE. LEARN WITHOUT LIMITS.
+
+\<img src="[https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:080B18,50:312E81,100:8B5CF6](https://capsule-render.vercel.app/api?type=waving\&height=120\&section=footer\&color=0:080B18,50:312E81,100:8B5CF6)" width="100%" alt="Midnight purple footer"/>
+
+\</div>
